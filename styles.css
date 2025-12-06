@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: #dde6e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    background-color: #f3f6f6;
+    width: 1750px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+nav{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    
+}
+.logo{
+    text-transform: uppercase;
+    margin-right: 30vw;
+}
+.navbar{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    margin-left: 0vw;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    font-weight: 550;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    font-family: inherit;
+}
+.Thumbnail{
+    display: flex;
+    justify-content: center;
+    background-image: url(images/SkyScrapper.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    object-fit: cover;
+    align-items: center;
+    max-width: 100%;
+    height: 70vh;
+    overflow: hidden;
+}
+.Thumbnail-Content{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-align: center;;
+}
+.Thumbnail-header{
+    text-transform: uppercase;
+    font-size: 10ch;
+}
+.subtext{
+    margin-top: 10px;
+    font-size: large;
+}
+.button{
+    margin-top: 90px;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    font-family: inherit;
+    font-weight: bold;
+
+}
+.Main-Thumbnail{
+    padding: 0px;
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+
+}
+.Table-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: auto;
+    padding: 100px;
+}
+.table-1, .table-2, .table-3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid gray;
+    padding: 50px;
+    border-radius: 15px;
+    width: 250px;
+    height: 400;
+    text-align: center;
+    gap: 10px;
+}
+.table-icons{
+    width: 150px;
+    height: 150px;
+}
+.content-images {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0px;
+  padding: 20px 10px;
+}
+.content-images img {
+    display: flex;
+    justify-content: center;
+  width: 100%;
+  max-width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.content-center{
+    display: flex;
+    justify-content: center;
+}
+.forms{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+}
+.Name-Email-Form{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin: 10px;
+}
+.Name-Email-Form input{
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+.Message textarea{
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  resize: none;
+  height: 100px;
+}
+input:focus,
+textarea:focus{
+  border-color: #999;
+}
+footer{
+    text-align: center;
+    border-top: 1px solid #777;
+    margin-top: 20px;
+    font-size: 13px;
+    padding: 20px;
+}
